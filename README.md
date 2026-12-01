@@ -1,19 +1,78 @@
-# Getting Started
-Install the dependencies and run the project
+# Google Clone 🔍
+
+A Google Search homepage clone built using modern frontend technologies. This project recreates the familiar Google search interface with a clean and responsive design.
+
+## 🚀 Features
+
+- Google-inspired homepage UI
+- Search bar with user input
+- Search functionality using Google Search
+- Clean and minimal design
+- Responsive layout
+- Google-style buttons and interface
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- React
+- Vite
+
+## 📦 Installation and Setup
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
 ```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd YOUR-REPOSITORY
+```
+
+### 3. Install Dependencies
+
+```bash
 npm install
+```
+
+### 4. Start the Development Server
+
+```bash
 npm start
 ```
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+If `npm start` does not work, try:
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could go further with one of our advanced courses 🚀
+```bash
+npm run dev
+```
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+### 5. Open in Browser
 
-Happy Coding!
+Open the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+## 📸 Preview
+
+Add screenshots of your Google Clone here to showcase your project.
+
+## 🎯 Purpose
+
+This project was created to practice frontend development skills, including building user interfaces, styling web pages, handling user input, and working with React and Vite.
+
+## 👨‍💻 Author
+
+Created with ❤️ as a frontend development project.
+
+## 📄 License
+
+This project is created for educational and learning purposes.
